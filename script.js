@@ -30,7 +30,7 @@ function tocarSom() {
 
 /* BOTÕES */
 const nomes = [
-"Eliana","Mara","Anuncia","Leandro","Layla","Eduardo","Nilson","Edison","José","Raquel","Emerson","Noemi","Djanira","Roque","Thiago","Éder","Ondina","Néia","Lucimara","Marina","Iara","Otto","Lucca","Vinni","Paulo","Shirley", ""];
+"Eliana","Mara","Natália","Anuncia","Leandro","Layla","Giuliano","Eduardo","Nilson","Silvana","Edison","José","Raquel","Emerson","Noemi","Djanira","Roque","Thiago","Éder","Ondina","Néia","Lucimara","Marina","Iara","Benedito","Otto","Lucca","Vinni","Conceição","Paulo","Shirley","Marco","Fernando", ""];
 /*Ordem alfabética: "","Anunciada","Djanira","Éder","Eduardo","Edison","Eliana","Emerson","Iara","José","Layla","Leandro","Lucca","Lucimara","Mara","Marina","Néia","Nilson","Noemi","Ondina","Otto","Paulo","Raquel","Roque","Vinni"];*/ 
 
 const container = document.getElementById("container");
